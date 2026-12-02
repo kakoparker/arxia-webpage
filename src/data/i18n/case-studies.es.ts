@@ -95,4 +95,97 @@ export const caseStudiesEs: Record<string, CaseStudyContent> = {
     videoDescription:
       "Un vídeo breve sobre cómo Rumanía reconstruyó los recorridos de las personas refugiadas en protección social, educación y empleo en torno a una sola cuenta y una capa de traducción con IA.",
   },
+  "icglr-regional-data-sharing": {
+    title: "Un estándar de datos para la región de los Grandes Lagos",
+    eyebrow: "Interoperabilidad regional de datos",
+    practices: ["Estándares de datos", "Interoperabilidad"],
+    lede:
+      "Cómo los doce Estados miembros de la CIRGL llegaron a compartir una arquitectura de datos auditable para los minerales, desde la mina hasta la exportación: un programa financiado por la Unión Europea y contratado a través de IMPACT, en el que Arxia lideró el trabajo técnico.",
+    summary:
+      "Doce países, un mismo lenguaje de datos para los minerales. Un estándar común que permite rastrear un envío desde la mina hasta el certificado, adoptado por todos los Estados miembros de la CIRGL.",
+    metaDescription:
+      "Cómo los 12 Estados miembros de la CIRGL adoptaron un estándar de datos auditable para minerales, de la mina a la exportación, con Arxia como líder técnico.",
+    metrics: [
+      { value: "12", label: "Estados miembros, un estándar" },
+      { value: "1", label: "Modelo de datos, de la mina a la exportación" },
+      { value: "2", label: "Años como líder técnico" },
+      { value: "EN · FR", label: "Estándar y formación bilingües" },
+    ],
+    problem: {
+      heading: "El problema",
+      paragraphs: [
+        "Cada uno de los doce Estados miembros de la CIRGL registraba los datos de minerales a su manera, con definiciones distintas de una mina, una licencia y un envío. La cadena de custodia no podía reconstruirse al cruzar una frontera, y los certificados de exportación se basaban en cifras que ningún tercero podía verificar.",
+        "Los informes regionales obligaban a conciliar hojas de cálculo que nunca se diseñaron para encajar. Sin un modelo común, ningún esfuerzo nacional producía una trazabilidad que la región pudiera respaldar.",
+      ],
+    },
+    solution: {
+      heading: "Cómo lo resolvimos",
+      intro:
+        "Empezamos por el estándar de datos, no por el software. Cada entidad del ciclo de vida minero se especificó formalmente, con sus atributos, tipos, reglas de validación y comportamiento a lo largo del ciclo, y después se incorporó a una plataforma que sigue el estándar en lugar de codificarlo a mano.",
+      figCaption: "Del estándar al despliegue",
+      figFrom: "Doce definiciones",
+      figTo: "Un estándar",
+      steps: [
+        { title: "Gobernar", text: "Una política de intercambio de datos para la base de datos regional, con las funciones de la Secretaría y de cada autoridad nacional." },
+        { title: "Modelar", text: "Un modelo semántico para toda la cadena de custodia: minas, licencias, lotes, actores y exportación." },
+        { title: "Publicar", text: "Esquemas legibles por máquina, una especificación OpenAPI y un contexto JSON-LD, en inglés y francés." },
+        { title: "Conectar", text: "Una capa de interoperabilidad que une las bases de datos nacionales con una plataforma regional de informes mediante API." },
+        { title: "Adoptar", text: "Validado con los Estados miembros, adoptado en Brazzaville en abril de 2026, con un manual de localización para cada país." },
+      ],
+      beneathLabel: "Presente en cada paso",
+      layers: [
+        {
+          title: "Diseño guiado por el estándar",
+          text: "La aplicación lee su modelo de datos de los esquemas publicados y cambia con el estándar, sin reprogramación manual.",
+          icon: "standard",
+        },
+        {
+          title: "Registros auditables",
+          text: "Registros inmutables y versionados, registros de auditoría de solo anexado y un historial de cambios a prueba de manipulaciones.",
+          icon: "audit",
+        },
+      ],
+    },
+    results: {
+      heading: "El resultado",
+      outcomes: [
+        { title: "Un estándar, adoptado", text: "La referencia común de la región para los datos de minerales, adoptada por los doce Estados miembros." },
+        { title: "Una solución lista para desplegar", text: "Una base de datos nacional de referencia con captura móvil que funciona sin conexión, desplegable país por país." },
+        { title: "Rutas de migración documentadas", text: "Burundi y Zambia evaluados, con rutas secuenciadas para dejar sus sistemas heredados." },
+      ],
+    },
+    impact: {
+      heading: "El impacto: minerales trazables en toda una región",
+      items: [
+        { title: "Transformación digital acelerada", figure: "speed" },
+        { title: "Trazabilidad de minerales, de la mina a la exportación", figure: "traceability" },
+        { title: "Más herramientas contra la minería ilegal", figure: "verification" },
+      ],
+    },
+    apply: {
+      heading: "Dónde más se aplica la arquitectura",
+      body:
+        "Los datos nacionales fragmentados no son solo un problema minero. Los informes climáticos, la trazabilidad agrícola, el comercio y la salud pública chocan con el mismo muro, y la misma capa neutral lo resuelve. El estándar cambia. La arquitectura no.",
+      figCaption: "La capa neutral",
+      pattern: {
+        users: "Organismo regional · Reguladores · Financiadores",
+        core: "Estándar común + validación de conformidad",
+        services: ["País", "País", "Actor privado"],
+      },
+      uses: [
+        { title: "Clima y medio ambiente", text: "Datos MRV que superan la verificación.", icon: "climate" },
+        { title: "Agricultura y sistemas alimentarios", text: "Origen trazable entre fronteras.", icon: "agriculture" },
+        { title: "Comercio y aduanas", text: "Un registro, aceptado en cada frontera.", icon: "trade" },
+        { title: "Salud pública y estadística", text: "Indicadores comparables, reportados una sola vez.", icon: "health" },
+      ],
+    },
+    cta: {
+      heading: "Hablemos.",
+      body:
+        "Para cualquier región que construya infraestructura de datos compartida, Arxia la ha llevado a cabo de principio a fin: el estándar, la plataforma y el despliegue en cada país.",
+    },
+    videoTitle: "One Chain: el caso de la CIRGL en 90 segundos",
+    videoDescription:
+      "Un vídeo breve sobre cómo doce países de los Grandes Lagos sustituyeron doce formas de registrar los minerales por un único estándar de datos compartido y verificable.",
+  },
 };

@@ -92,7 +92,7 @@ export const portfolioEs: Record<string, PortfolioOverlay> = {
     description:
       "Desarrollo de la arquitectura técnica y la especificación de requisitos de la plataforma regional de intercambio de datos, destinada a ser utilizada por los 12 Estados miembros de la CIRGL.",
     categoryLabel: C.interoperability,
-    client: "GIZ / CIRGL",
+    client: "Unión Europea (vía IMPACT) / GIZ / CIRGL",
     country: "Regional (CIRGL, 12 Estados miembros)",
   },
   "rwanda-mining-standard": {
@@ -132,7 +132,7 @@ export const portfolioEs: Record<string, PortfolioOverlay> = {
     description:
       "Desarrollo de la política de intercambio de datos, el estándar técnico, el modelo semántico de datos y su transposición técnica para la CIRGL y sus 12 países miembros.",
     categoryLabel: C.dataGovernance,
-    client: "Impact Transform / CIRGL",
+    client: "Unión Europea / IMPACT / CIRGL",
     country: "Regional (CIRGL, 12 países miembros)",
   },
   "rwanda-consent-governance": {

@@ -7,7 +7,10 @@
 // data, so the two cannot drift.
 
 /** Slugs of every project that has a case study page. */
-export const CASE_STUDY_SLUGS: readonly string[] = ["romania-ukrainian-interop"];
+export const CASE_STUDY_SLUGS: readonly string[] = [
+  "romania-ukrainian-interop",
+  "icglr-regional-data-sharing",
+];
 
 export function hasCaseStudy(slug: string): boolean {
   return CASE_STUDY_SLUGS.includes(slug);

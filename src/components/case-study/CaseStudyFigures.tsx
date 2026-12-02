@@ -1,4 +1,17 @@
-import { Globe2, Languages, ListChecks, Network, Users, type LucideIcon } from "lucide-react";
+import {
+  Braces,
+  Container,
+  Globe2,
+  HeartPulse,
+  History,
+  Languages,
+  Leaf,
+  ListChecks,
+  Network,
+  Users,
+  Wheat,
+  type LucideIcon,
+} from "lucide-react";
 import type { CaseStudyContent, CaseStudyIcon, ImpactFigure } from "@/data/case-studies";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -14,6 +27,12 @@ const ICONS: Record<CaseStudyIcon, LucideIcon> = {
   migration: Users,
   "social-protection": ListChecks,
   multilingual: Globe2,
+  standard: Braces,
+  audit: History,
+  climate: Leaf,
+  agriculture: Wheat,
+  trade: Container,
+  health: HeartPulse,
 };
 
 /** Lucide icon in the site's square container (Icon System spec). */
@@ -169,10 +188,43 @@ function InstitutionsDrawing() {
   );
 }
 
+/** One unbroken chain from the mine to the export, the record riding along it. */
+function TraceabilityDrawing() {
+  return (
+    <>
+      {/* Mine (a hard-hat triangle) and export (a box), joined by four links. */}
+      <path d="M4 52 16 30l12 22Z" {...stroke} />
+      {[34, 58, 82, 106].map((x) => (
+        <rect key={x} x={x} y="34" width="20" height="12" rx="6" {...stroke} />
+      ))}
+      <rect x="132" y="28" width="24" height="24" {...stroke} />
+      {/* The shipment's record, the only red: it travels intact. */}
+      <rect x="65" y="22" width="6" height="6" fill="#ED1C24" />
+      <path d="M68 28v6" stroke="#ED1C24" strokeWidth={1.5} />
+    </>
+  );
+}
+
+/** A certificate whose figures can be checked: the stamp, then the tick. */
+function VerificationDrawing() {
+  return (
+    <>
+      <rect x="30" y="6" width="56" height="68" {...stroke} />
+      <path d="M40 22h36M40 32h36M40 42h24" {...faint} />
+      <circle cx="70" cy="58" r="9" {...stroke} />
+      <path d="M100 40h16" {...faint} />
+      <rect x="122" y="27" width="26" height="26" stroke="#ED1C24" strokeWidth={1.5} fill="none" />
+      <path d="m128 40 5 5 10-10" stroke="#ED1C24" strokeWidth={1.5} fill="none" />
+    </>
+  );
+}
+
 const DRAWINGS: Record<ImpactFigure, () => React.JSX.Element> = {
   burden: BurdenDrawing,
   speed: SpeedDrawing,
   institutions: InstitutionsDrawing,
+  traceability: TraceabilityDrawing,
+  verification: VerificationDrawing,
 };
 
 export function ImpactDrawing({ figure }: { figure: ImpactFigure }) {
