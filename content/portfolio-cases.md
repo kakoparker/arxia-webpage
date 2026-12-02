@@ -276,7 +276,7 @@ Assessment of digital maturity and data management in mining and minerals in Bur
 
 ### Consent Governance & Personal Data Protection – Rwanda
 Development of Consent Governance & Personal Data Protection Agreements prototype based on GovStack Consent Building Block.
-- **Client:** GIZ / IREMBO / RISA
+- **Client:** GIZ / RISA
 - **Country:** Rwanda
 - **Year:** 2024
 
