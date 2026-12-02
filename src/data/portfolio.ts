@@ -1,6 +1,11 @@
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Portfolio — 44 projects, tagged by domain of expertise.
+// Portfolio — 66 projects, tagged by domain of expertise.
+//
+// Source of truth: the CRM portfolio (BornglobalCRM, workspace "arxia").
+// Last synced December 2026: every verified-or-unverified CRM entry that is
+// not a programme umbrella, a candidate or a "client TBC" placeholder has a
+// card here, and years, clients and figures follow the CRM record.
 //
 // Every project carries a stable `slug` and a `domain`
 // (`data | process | intelligence`). The legacy `category` / `categoryLabel`
@@ -8,14 +13,14 @@
 // section, which still group by the older, finer-grained category list.
 //
 // The `vertical` tag (govtech | industries) was dropped when the Industries
-// vertical was retired. All 43 projects were retained: the private-sector work
-// still evidences the same Data / Process / Intelligence capability that the
+// vertical was retired. The private-sector work was retained: it still
+// evidences the same Data / Process / Intelligence capability that the
 // government offer is built on.
 //
 // Distribution by domain:
-//   data          → 10
-//   process       → 21
-//   intelligence  → 13
+//   data          → 12
+//   process       → 33
+//   intelligence  → 21
 // ─────────────────────────────────────────────────────────────────────────────
 
 /**
@@ -51,7 +56,7 @@ export const portfolioProjects: PortfolioProject[] = [
       "Consultancy for the digital transformation of the Government of Senegal, enabling adoption of the GovStack framework aligned with the national strategy New Deal Technologique.",
     client: "GIZ (consortium led by GOPA)",
     country: "Senegal",
-    year: "2025",
+    year: "2025–2026",
     featured: true,
     category: "digital-government",
     categoryLabel: "Digital Government",
@@ -122,7 +127,7 @@ export const portfolioProjects: PortfolioProject[] = [
     domain: "process",
     description:
       "Consultancy for Romania's e-Government strategy, including policy review, process redesign for 36 \"Life Events\", and capacity building for 16 central public institutions.",
-    client: "General Secretariate of the Government of Romania (consortium led by Ernst & Young)",
+    client: "General Secretariat of the Government of Romania (consortium led by Ernst & Young)",
     country: "Romania",
     year: "2020",
     category: "digital-government",
@@ -136,7 +141,7 @@ export const portfolioProjects: PortfolioProject[] = [
     domain: "data",
     description:
       "Consultancy for the Digital Social Protection Platform Architecture of Cambodia and Pub/Sub Implementation integrating X-Road, following GovStack architecture approach.",
-    client: "Swiss Tropical and Public Health Institute (Swiss TPH)",
+    client: "GIZ / Swiss Tropical and Public Health Institute (Swiss TPH)",
     country: "Cambodia",
     year: "2025",
     featured: true,
@@ -151,7 +156,7 @@ export const portfolioProjects: PortfolioProject[] = [
       "Developed the technical architecture and requirements specification for the regional data sharing platform to be used by 12 member states of ICGLR.",
     client: "GIZ / ICGLR",
     country: "Regional (ICGLR – 12 member states)",
-    year: "2025",
+    year: "2024–2026",
     category: "interoperability",
     categoryLabel: "Interoperability and Standardization",
   },
@@ -175,7 +180,7 @@ export const portfolioProjects: PortfolioProject[] = [
       "Acceleration of GovStack adoption in Rwanda with emphasis on Workflow Building Block and Consent Building Block.",
     client: "GIZ / RISA / ICGLR",
     country: "Rwanda",
-    year: "2024",
+    year: "2024–2026",
     category: "interoperability",
     categoryLabel: "Interoperability and Standardization",
   },
@@ -194,13 +199,13 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "rwanda-integration-coaching",
-    title: "Software Integration Architecture Coaching – RISA Rwanda",
+    title: "Software Integration Architecture & TYPO3 Coaching – RISA Rwanda",
     domain: "data",
     description:
-      "Coaching in Software Integration Architecture for RISA technical personnel. Delivered with Evolve Ltd.",
+      "Coaching of RISA's technical personnel in software integration architecture and in TYPO3 development for the government's websites. 10 RISA specialists trained. Delivered with Evolve Ltd.",
     client: "GIZ / RISA",
     country: "Rwanda",
-    year: "2020",
+    year: "2019–2020",
     category: "interoperability",
     categoryLabel: "Interoperability and Standardization",
   },
@@ -222,7 +227,7 @@ export const portfolioProjects: PortfolioProject[] = [
     domain: "data",
     description:
       "Development of Consent Governance & Personal Data Protection Agreements prototype based on GovStack Consent Building Block.",
-    client: "GIZ / IREMBO / RISA",
+    client: "GIZ / RISA",
     country: "Rwanda",
     year: "2024",
     category: "data-governance",
@@ -259,7 +264,7 @@ export const portfolioProjects: PortfolioProject[] = [
     title: "E-Procurement Web Platform – Romania",
     domain: "process",
     description:
-      "Web platform for public institutions providing workflows for the entire procurement lifecycle. Used by 50+ public organizations.",
+      "Web platform for public institutions providing workflows for the entire procurement lifecycle. Implemented by 100+ public institutions.",
     client: "Arxia (own product)",
     country: "Romania",
     year: "2016",
@@ -287,9 +292,9 @@ export const portfolioProjects: PortfolioProject[] = [
     domain: "process",
     description:
       "Training and development support for the websites of the Government of Somalia. Arxia subcontracted by TYPO3 GmbH.",
-    client: "ITU / GIZ / TYPO3 GmbH",
+    client: "ITU / TYPO3 GmbH",
     country: "Somalia",
-    year: "2025",
+    year: "2024–2025",
     category: "web-development",
     categoryLabel: "Web Development",
   },
@@ -306,26 +311,14 @@ export const portfolioProjects: PortfolioProject[] = [
     categoryLabel: "Web Development",
   },
   {
-    slug: "rwanda-typo3-coaching",
-    title: "TYPO3 Development Coaching – Government of Rwanda",
-    domain: "process",
-    description:
-      "Coaching in TYPO3 development for the websites of the government of Rwanda. Delivered with Evolve Ltd.",
-    client: "GIZ / RISA",
-    country: "Rwanda",
-    year: "2020",
-    category: "web-development",
-    categoryLabel: "Web Development",
-  },
-  {
     slug: "rwanda-government-portals",
     title: "Government Web Portals & Digital Infrastructure – Rwanda",
     domain: "process",
     description:
-      "Design and deployment of government websites, digital service portals and technology infrastructure. Developed the multi-tenant architecture holding over 350 government websites.",
+      "Design and deployment of the multi-tenant architecture of the government's shared web platform, holding 250+ government websites and 5,000+ pages. Included TYPO3 modernisation, the GovStack CMS building block, accessibility remediation and training for RISA's technical staff.",
     client: "GIZ / RISA",
     country: "Rwanda",
-    year: "2020",
+    year: "2024–2026",
     featured: true,
     category: "web-development",
     categoryLabel: "Web Development",
@@ -337,10 +330,10 @@ export const portfolioProjects: PortfolioProject[] = [
     title: "Nanotec Portal & Intranet Support",
     domain: "process",
     description:
-      "Continuous evolution support for Nanotec's portal and intranets on TYPO3 CMS technology.",
+      "Continuous evolution of a TYPO3 enterprise portal that is at once a B2B webshop, product catalogue, build-to-order configurator and PIM for about 440,000 products.",
     client: "Nanotec Electronic GmbH & Co. KG",
     country: "Germany / EU",
-    year: "2024",
+    year: "2024–2026",
     category: "web-development",
     categoryLabel: "Web Development",
   },
@@ -349,10 +342,10 @@ export const portfolioProjects: PortfolioProject[] = [
     title: "Philips Speech Portal & Intranet Support",
     domain: "process",
     description:
-      "Continuous evolution support for the Philips Speech division portal and intranets on TYPO3 CMS technology.",
+      "Continuous evolution and maintenance of the Philips Dictation platform: 60+ country sites in 5 languages served from one TYPO3 instance and one design system, with a partner portal and intranets.",
     client: "Speech Processing Solutions (Philips)",
-    country: "Global",
-    year: "2022",
+    country: "Austria",
+    year: "2021–2026",
     category: "web-development",
     categoryLabel: "Web Development",
   },
@@ -390,7 +383,7 @@ export const portfolioProjects: PortfolioProject[] = [
       "Implementation of a multi-channel AI NLP-based virtual assistant for government communication with the citizens, including those who are not literate. Channels: Web, Mobile app, USSD, Voice call in local language.",
     client: "GIZ / Rwanda Biomedical Center",
     country: "Rwanda",
-    year: "2021–2023",
+    year: "2021–2022",
     featured: true,
     category: "artificial-intelligence",
     categoryLabel: "Artificial Intelligence",
@@ -595,6 +588,284 @@ export const portfolioProjects: PortfolioProject[] = [
     year: "2025",
     category: "business-strategy",
     categoryLabel: "Business Strategy & Consulting",
+  },
+
+  // ── Added from the CRM portfolio (sync of December 2026) ─────────
+  {
+    slug: "senegal-health-interoperability",
+    title: "National & Health Sector Interoperability Frameworks – Senegal",
+    domain: "data",
+    description:
+      "Definition of Senegal's national interoperability framework, with the principles, rules and reference architecture every public institution will follow, and of a sectoral framework that adapts them to health data and services.",
+    client: "GIZ (consortium led by GOPA)",
+    country: "Senegal",
+    year: "2026",
+    category: "interoperability",
+    categoryLabel: "Interoperability and Standardization",
+  },
+  {
+    slug: "rwanda-dpi-guidelines",
+    title: "National DPI Guidelines – Rwanda",
+    domain: "process",
+    description:
+      "Drafting of Rwanda's National DPI Guidelines (principles, standards and safeguards), the DPI classification framework, the dependency map of DPI building blocks with sequencing priorities, and interoperability guidelines with API specifications in OpenAPI 3.0.",
+    client: "Gates Foundation / Genesis Analytics",
+    country: "Rwanda",
+    year: "2026",
+    category: "digital-government",
+    categoryLabel: "Digital Government",
+  },
+  {
+    slug: "cambodia-social-protection-assessment",
+    title: "Digital Transformation Assessment of the Social Protection Sector – Cambodia",
+    domain: "process",
+    description:
+      "Assessment of the digital transformation of Cambodia's social protection sector.",
+    client: "GIZ / GFA Consulting Group",
+    country: "Cambodia",
+    year: "2026",
+    category: "digital-government",
+    categoryLabel: "Digital Government",
+  },
+  {
+    slug: "govstack-situational-assessment",
+    title: "GovStack 5-Year Situational Assessment",
+    domain: "process",
+    description:
+      "Five-year situational assessment of the GovStack initiative.",
+    client: "GIZ / GovStack",
+    country: "Multi-country",
+    year: "2026",
+    category: "digital-government",
+    categoryLabel: "Digital Government",
+  },
+  {
+    slug: "botswana-bidpa-strategy",
+    title: "Digital Transformation Strategy – BIDPA, Botswana",
+    domain: "process",
+    description:
+      "Development of a digital transformation strategy for the Botswana Institute for Development Policy Analysis (BIDPA).",
+    client: "TECMO / BIDPA",
+    country: "Botswana",
+    year: "2026",
+    category: "digital-government",
+    categoryLabel: "Digital Government",
+  },
+  {
+    slug: "uganda-eservices-study",
+    title: "e-Services Study & Funding Plan – Uganda",
+    domain: "process",
+    description:
+      "Study of Uganda's public e-services and preparation of a funding plan for their development.",
+    client: "European Union / DT Global",
+    country: "Uganda",
+    year: "2026",
+    category: "digital-government",
+    categoryLabel: "Digital Government",
+  },
+  {
+    slug: "cote-divoire-ai-sandboxes",
+    title: "AI Regulatory Sandboxes for Sectoral AI Adoption – Côte d'Ivoire",
+    domain: "intelligence",
+    description:
+      "Design of AI regulatory sandboxes to support the adoption of AI across sectors in Côte d'Ivoire.",
+    client: "World Bank / Salience Consulting",
+    country: "Côte d'Ivoire",
+    year: "2026",
+    category: "artificial-intelligence",
+    categoryLabel: "Artificial Intelligence",
+  },
+  {
+    slug: "burundi-websites-diploma-registry",
+    title: "Government & University Websites and National Diploma Registry – Burundi",
+    domain: "process",
+    description:
+      "Government and university websites on TYPO3, and a national diploma registry for Burundi.",
+    client: "European Union",
+    country: "Burundi",
+    year: "2026",
+    category: "web-development",
+    categoryLabel: "Web Development",
+  },
+  {
+    slug: "eu-einvoicing-standards",
+    title: "European e-Invoicing & e-Procurement Standards (CEN · ASRO)",
+    domain: "data",
+    description:
+      "A decade of direct contribution to the European standards for electronic public procurement and e-invoicing through CEN and ASRO. Member of the European Commission's eInvoicing Technical Advisory Group (Digital Europe Programme, 2022–2025), lead of the eInvoicing Working Group of Romania's National Committee for Digital Transformation (2020), and rapporteur for Romania on e-invoicing standard adoption with DG GROW (2019–2020).",
+    client: "European Commission / CEN / ASRO",
+    country: "European Union",
+    year: "2015–2025",
+    category: "electronic-invoicing",
+    categoryLabel: "Electronic Invoicing",
+  },
+  {
+    slug: "caja-cusco-ai-workshop",
+    title: "AI Accelerator Workshop – Caja Cusco",
+    domain: "intelligence",
+    description:
+      "AI Accelerator workshop for Caja Cusco, a municipal savings and credit bank.",
+    client: "Caja Cusco (CMAC Cusco)",
+    country: "Perú",
+    year: "2026",
+    category: "artificial-intelligence",
+    categoryLabel: "Artificial Intelligence",
+  },
+  {
+    slug: "caja-cusco-ai-starter",
+    title: "AI Accelerator STARTER – Caja Cusco",
+    domain: "intelligence",
+    description:
+      "AI Accelerator STARTER programme across three departments of Caja Cusco.",
+    client: "Caja Cusco (CMAC Cusco)",
+    country: "Perú",
+    year: "2026",
+    category: "artificial-intelligence",
+    categoryLabel: "Artificial Intelligence",
+  },
+  {
+    slug: "caja-cusco-ai-governance",
+    title: "AI Governance Consultancy – Caja Cusco",
+    domain: "intelligence",
+    description:
+      "Consultancy on AI governance for Caja Cusco.",
+    client: "Caja Cusco (CMAC Cusco)",
+    country: "Perú",
+    year: "2026",
+    category: "artificial-intelligence",
+    categoryLabel: "Artificial Intelligence",
+  },
+  {
+    slug: "grupo-scp-ai-governance",
+    title: "AI Governance & Diagnostic – Grupo SCP",
+    domain: "intelligence",
+    description:
+      "AI governance and diagnostic engagement for Grupo SCP.",
+    client: "Grupo SCP",
+    country: "Perú",
+    year: "2026",
+    category: "artificial-intelligence",
+    categoryLabel: "Artificial Intelligence",
+  },
+  {
+    slug: "coinrefri-ai-workshop",
+    title: "AI Accelerator Workshop – Coinrefri",
+    domain: "intelligence",
+    description:
+      "AI Accelerator workshop for Coinrefri.",
+    client: "Coinrefri",
+    country: "Perú",
+    year: "2026",
+    category: "artificial-intelligence",
+    categoryLabel: "Artificial Intelligence",
+  },
+  {
+    slug: "coinrefri-ai-ignite",
+    title: "AI IGNITE – Coinrefri Air",
+    domain: "intelligence",
+    description:
+      "AI IGNITE programme for Coinrefri Air.",
+    client: "Coinrefri",
+    country: "Perú",
+    year: "2026",
+    category: "artificial-intelligence",
+    categoryLabel: "Artificial Intelligence",
+  },
+  {
+    slug: "talento-digital-ai-training",
+    title: "AI in SENCE Training Plans – Talento Digital",
+    domain: "intelligence",
+    description:
+      "AI component in the SENCE training plans of Talento Digital para Chile, delivered with Dyatec.",
+    client: "Fundación Chile / Dyatec",
+    country: "Chile",
+    year: "2026",
+    category: "artificial-intelligence",
+    categoryLabel: "Artificial Intelligence",
+  },
+  {
+    slug: "el-salvador-eu-market-access",
+    title: "EU Market Access & Matchmaking for IT Companies – El Salvador",
+    domain: "process",
+    description:
+      "EU market access and matchmaking support for ten Salvadoran IT companies, within the EU-funded Ilamatepec project implemented by ITC.",
+    client: "European Union / International Trade Centre (ITC)",
+    country: "El Salvador",
+    year: "2026",
+    category: "business-strategy",
+    categoryLabel: "Business Strategy & Consulting",
+  },
+  {
+    slug: "parkinson-schweiz-platform",
+    title: "Parkinson Schweiz – Trilingual Patient-Organisation Platform",
+    domain: "process",
+    description:
+      "Development and maintenance of the whole web platform of Parkinson Schweiz in German, French and Italian: counselling content, the Parkinfon hotline, online consultation, a self-help group finder, a classified-ads marketplace, events, shop, membership and donations.",
+    client: "Parkinson Schweiz",
+    country: "Switzerland",
+    year: "2020–2026",
+    category: "web-development",
+    categoryLabel: "Web Development",
+  },
+  {
+    slug: "brinel-design-system",
+    title: "BRINEL | IQANTO – Corporate Website on a UI Design System",
+    domain: "process",
+    description:
+      "Relaunch on a UI design system (component library, grid, type and colour, reusable content elements), extended continuously since. The system carried the full rebrand from Net BRINEL to BRINEL | IQANTO without a second relaunch. Bilingual Romanian and English.",
+    client: "BRINEL | IQANTO",
+    country: "Romania",
+    year: "2022–2026",
+    category: "web-development",
+    categoryLabel: "Web Development",
+  },
+  {
+    slug: "remystahl-relaunch",
+    title: "Remystahl – Relaunch & Product Catalogue",
+    domain: "process",
+    description:
+      "Full TYPO3 relaunch on a reusable UI design system, built around a filterable product catalogue, with downloads, certifications, news, careers and quote requests in German, English, French and Turkish.",
+    client: "Remystahl",
+    country: "Germany",
+    year: "2026",
+    category: "web-development",
+    categoryLabel: "Web Development",
+  },
+  {
+    slug: "stiftung-buehl-website",
+    title: "Stiftung Bühl – Foundation Website",
+    domain: "process",
+    description:
+      "TYPO3 website for the foundation, with job listings, an availability checker for school and training places, news and events, donations, holiday-home rental, newsletter and annual reports.",
+    client: "Stiftung Bühl",
+    country: "Switzerland",
+    year: "2021–2025",
+    category: "web-development",
+    categoryLabel: "Web Development",
+  },
+  {
+    slug: "rcg-education-platforms",
+    title: "Educational Platforms for Students (TYPO3 + Moodle)",
+    domain: "process",
+    description:
+      "Five TYPO3 + Moodle platforms supporting internships, continuous learning and entrepreneurship for students in tourism and food services, with online internship contracts, timesheets and journals, a virtual library and courses, job offers, a forum and a Lean Canvas business-plan tool.",
+    client: "RCG Consulting",
+    country: "Romania",
+    year: "2022–2023",
+    category: "web-development",
+    categoryLabel: "Web Development",
+  },
+  {
+    slug: "arxia-accessibility-websites",
+    title: "Accessibility Audit Websites – EN 301 549 Conformance",
+    domain: "process",
+    description:
+      "Two TYPO3 sites for Arxia's accessibility-audit services, built and audited to EN 301 549 V3.2.1 and WCAG 2.1 A + AA. Their full Accessibility Conformance Reports (VPAT 2.5Rev) are published, with every applicable criterion rated Supports.",
+    client: "Arxia (own product)",
+    country: "Romania",
+    year: "2025",
+    category: "web-development",
+    categoryLabel: "Web Development",
   },
 ];
 

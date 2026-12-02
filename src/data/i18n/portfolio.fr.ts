@@ -1,6 +1,6 @@
 // French text overlay for src/data/portfolio.ts. Same shape as the ES file.
 // Carries title + localized categoryLabel + description + client + country
-// for all 44 projects.
+// for all 66 projects.
 import type { PortfolioOverlay } from "./portfolio.es";
 
 const C = {
@@ -76,7 +76,7 @@ export const portfolioFr: Record<string, PortfolioOverlay> = {
     description:
       "Conseil pour l'architecture de la plateforme numérique de protection sociale du Cambodge et mise en œuvre du Pub/Sub avec intégration de X-Road, selon l'approche d'architecture de GovStack.",
     categoryLabel: C.interoperability,
-    client: "Institut tropical et de santé publique suisse (Swiss TPH)",
+    client: "GIZ / Institut tropical et de santé publique suisse (Swiss TPH)",
     country: "Cambodge",
   },
   "icglr-regional-data-sharing": {
@@ -112,9 +112,9 @@ export const portfolioFr: Record<string, PortfolioOverlay> = {
     country: "Roumanie",
   },
   "rwanda-integration-coaching": {
-    title: "Coaching en architecture d'intégration logicielle – RISA Rwanda",
+    title: "Coaching en architecture d'intégration logicielle et TYPO3 – RISA Rwanda",
     description:
-      "Coaching en architecture d'intégration logicielle pour le personnel technique de RISA. Réalisé avec Evolve Ltd.",
+      "Coaching du personnel technique de RISA en architecture d'intégration logicielle et en développement TYPO3 pour les sites web du gouvernement. 10 spécialistes de RISA formés. Réalisé avec Evolve Ltd.",
     categoryLabel: C.interoperability,
     client: "GIZ / RISA",
     country: "Rwanda",
@@ -132,7 +132,7 @@ export const portfolioFr: Record<string, PortfolioOverlay> = {
     description:
       "Développement d'un prototype de gouvernance du consentement et d'accords de protection des données personnelles fondé sur le Consent Building Block de GovStack.",
     categoryLabel: C.dataGovernance,
-    client: "GIZ / IREMBO / RISA",
+    client: "GIZ / RISA",
     country: "Rwanda",
   },
   "uganda-ppda": {
@@ -154,7 +154,7 @@ export const portfolioFr: Record<string, PortfolioOverlay> = {
   "romania-eprocurement-platform": {
     title: "Plateforme web d'e-procurement – Roumanie",
     description:
-      "Plateforme web pour les institutions publiques offrant des workflows couvrant l'ensemble du cycle de vie de la commande. Utilisée par plus de 50 organisations publiques.",
+      "Plateforme web pour les institutions publiques offrant des workflows couvrant l'ensemble du cycle de vie de la commande. Mise en œuvre par plus de 100 institutions publiques.",
     categoryLabel: C.publicProcurement,
     client: "Arxia (produit propre)",
     country: "Roumanie",
@@ -172,7 +172,7 @@ export const portfolioFr: Record<string, PortfolioOverlay> = {
     description:
       "Formation et appui au développement pour les sites web du Gouvernement de Somalie. Arxia sous-traitée par TYPO3 GmbH.",
     categoryLabel: C.webDevelopment,
-    client: "UIT / GIZ / TYPO3 GmbH",
+    client: "UIT / TYPO3 GmbH",
     country: "Somalie",
   },
   "risa-cms-govstack": {
@@ -183,18 +183,10 @@ export const portfolioFr: Record<string, PortfolioOverlay> = {
     client: "GIZ / Rwanda Information Society Authority (RISA)",
     country: "Rwanda",
   },
-  "rwanda-typo3-coaching": {
-    title: "Coaching en développement TYPO3 – Gouvernement du Rwanda",
-    description:
-      "Coaching en développement TYPO3 pour les sites web du gouvernement du Rwanda. Réalisé avec Evolve Ltd.",
-    categoryLabel: C.webDevelopment,
-    client: "GIZ / RISA",
-    country: "Rwanda",
-  },
   "rwanda-government-portals": {
     title: "Portails web gouvernementaux et infrastructure numérique – Rwanda",
     description:
-      "Conception et déploiement de sites web gouvernementaux, de portails de services numériques et d'infrastructures technologiques. Développement de l'architecture multitenant hébergeant plus de 350 sites web gouvernementaux.",
+      "Conception et déploiement de l'architecture multitenant de la plateforme web partagée du gouvernement, qui héberge plus de 250 sites web gouvernementaux et plus de 5 000 pages. Comprend la modernisation de TYPO3, le building block CMS de GovStack, la remédiation de l'accessibilité et la formation du personnel technique de RISA.",
     categoryLabel: C.webDevelopment,
     client: "GIZ / RISA",
     country: "Rwanda",
@@ -202,7 +194,7 @@ export const portfolioFr: Record<string, PortfolioOverlay> = {
   "nanotec-portal": {
     title: "Support du portail et de l'intranet Nanotec",
     description:
-      "Support d'évolution continue pour le portail et les intranets de Nanotec sur la technologie CMS TYPO3.",
+      "Évolution continue d'un portail d'entreprise TYPO3 qui est à la fois boutique en ligne B2B, catalogue produits, configurateur sur commande et PIM pour environ 440 000 produits.",
     categoryLabel: C.webDevelopment,
     client: "Nanotec Electronic GmbH & Co. KG",
     country: "Allemagne / UE",
@@ -210,10 +202,10 @@ export const portfolioFr: Record<string, PortfolioOverlay> = {
   "philips-speech-portal": {
     title: "Support du portail et de l'intranet Philips Speech",
     description:
-      "Support d'évolution continue pour le portail et les intranets de la division Philips Speech sur la technologie CMS TYPO3.",
+      "Évolution et maintenance continues de la plateforme Philips Dictation : plus de 60 sites pays en 5 langues servis depuis une seule instance TYPO3 et un seul système de design, avec portail partenaires et intranets.",
     categoryLabel: C.webDevelopment,
     client: "Speech Processing Solutions (Philips)",
-    country: "Mondial",
+    country: "Autriche",
   },
   "stockli-websites": {
     title: "Sites web Müllex et Stöckli – Suisse",
@@ -366,5 +358,189 @@ export const portfolioFr: Record<string, PortfolioOverlay> = {
     categoryLabel: C.business,
     client: "ONU / Centre du commerce international (ITC)",
     country: "Ouganda",
+  },
+  "senegal-health-interoperability": {
+    title: "Cadres d'interopérabilité national et du secteur de la santé – Sénégal",
+    description:
+      "Définition du cadre national d'interopérabilité du Sénégal, avec les principes, les règles et l'architecture de référence que suivra chaque institution publique, et d'un cadre sectoriel qui les adapte aux données et services de santé.",
+    categoryLabel: C.interoperability,
+    client: "GIZ (consortium dirigé par GOPA)",
+    country: "Sénégal",
+  },
+  "rwanda-dpi-guidelines": {
+    title: "Lignes directrices nationales sur les DPI – Rwanda",
+    description:
+      "Rédaction des lignes directrices nationales sur les DPI du Rwanda (principes, normes et garde-fous), du cadre de classification des DPI, de la carte des dépendances entre building blocks avec priorités de séquencement, et des lignes directrices d'interopérabilité avec spécifications d'API en OpenAPI 3.0.",
+    categoryLabel: C.digitalGovernment,
+    client: "Fondation Gates / Genesis Analytics",
+    country: "Rwanda",
+  },
+  "cambodia-social-protection-assessment": {
+    title: "Évaluation de la transformation numérique du secteur de la protection sociale – Cambodge",
+    description:
+      "Évaluation de la transformation numérique du secteur de la protection sociale du Cambodge.",
+    categoryLabel: C.digitalGovernment,
+    client: "GIZ / GFA Consulting Group",
+    country: "Cambodge",
+  },
+  "govstack-situational-assessment": {
+    title: "Évaluation de situation sur 5 ans de GovStack",
+    description:
+      "Évaluation de situation sur cinq ans de l'initiative GovStack.",
+    categoryLabel: C.digitalGovernment,
+    client: "GIZ / GovStack",
+    country: "Multipays",
+  },
+  "botswana-bidpa-strategy": {
+    title: "Stratégie de transformation numérique – BIDPA, Botswana",
+    description:
+      "Élaboration d'une stratégie de transformation numérique pour le Botswana Institute for Development Policy Analysis (BIDPA).",
+    categoryLabel: C.digitalGovernment,
+    client: "TECMO / BIDPA",
+    country: "Botswana",
+  },
+  "uganda-eservices-study": {
+    title: "Étude des e-services et plan de financement – Ouganda",
+    description:
+      "Étude des e-services publics de l'Ouganda et préparation d'un plan de financement pour leur développement.",
+    categoryLabel: C.digitalGovernment,
+    client: "Union européenne / DT Global",
+    country: "Ouganda",
+  },
+  "cote-divoire-ai-sandboxes": {
+    title: "Bacs à sable réglementaires pour l'adoption sectorielle de l'IA – Côte d'Ivoire",
+    description:
+      "Conception de bacs à sable réglementaires pour accompagner l'adoption de l'IA dans plusieurs secteurs en Côte d'Ivoire.",
+    categoryLabel: C.ai,
+    client: "Banque mondiale / Salience Consulting",
+    country: "Côte d'Ivoire",
+  },
+  "burundi-websites-diploma-registry": {
+    title: "Sites web gouvernementaux et universitaires et registre national des diplômes – Burundi",
+    description:
+      "Sites web gouvernementaux et universitaires sur TYPO3, et registre national des diplômes pour le Burundi.",
+    categoryLabel: C.webDevelopment,
+    client: "Union européenne",
+    country: "Burundi",
+  },
+  "eu-einvoicing-standards": {
+    title: "Normes européennes de facturation et de marchés publics électroniques (CEN · ASRO)",
+    description:
+      "Une décennie de contribution directe aux normes européennes de marchés publics électroniques et de facturation électronique, via le CEN et l'ASRO. Membre du groupe consultatif technique eInvoicing de la Commission européenne (programme pour une Europe numérique, 2022–2025), responsable du groupe de travail eInvoicing du Comité national pour la transformation numérique de la Roumanie (2020) et rapporteur pour la Roumanie sur l'adoption de la norme de facturation électronique auprès de la DG GROW (2019–2020).",
+    categoryLabel: C.einvoicing,
+    client: "Commission européenne / CEN / ASRO",
+    country: "Union européenne",
+  },
+  "caja-cusco-ai-workshop": {
+    title: "Atelier AI Accelerator – Caja Cusco",
+    description:
+      "Atelier AI Accelerator pour Caja Cusco, caisse municipale d'épargne et de crédit.",
+    categoryLabel: C.ai,
+    client: "Caja Cusco (CMAC Cusco)",
+    country: "Pérou",
+  },
+  "caja-cusco-ai-starter": {
+    title: "AI Accelerator STARTER – Caja Cusco",
+    description:
+      "Programme AI Accelerator STARTER dans trois départements de Caja Cusco.",
+    categoryLabel: C.ai,
+    client: "Caja Cusco (CMAC Cusco)",
+    country: "Pérou",
+  },
+  "caja-cusco-ai-governance": {
+    title: "Conseil en gouvernance de l'IA – Caja Cusco",
+    description:
+      "Conseil en gouvernance de l'IA pour Caja Cusco.",
+    categoryLabel: C.ai,
+    client: "Caja Cusco (CMAC Cusco)",
+    country: "Pérou",
+  },
+  "grupo-scp-ai-governance": {
+    title: "Gouvernance et diagnostic IA – Grupo SCP",
+    description:
+      "Mission de gouvernance et de diagnostic IA pour Grupo SCP.",
+    categoryLabel: C.ai,
+    client: "Grupo SCP",
+    country: "Pérou",
+  },
+  "coinrefri-ai-workshop": {
+    title: "Atelier AI Accelerator – Coinrefri",
+    description:
+      "Atelier AI Accelerator pour Coinrefri.",
+    categoryLabel: C.ai,
+    client: "Coinrefri",
+    country: "Pérou",
+  },
+  "coinrefri-ai-ignite": {
+    title: "AI IGNITE – Coinrefri Air",
+    description:
+      "Programme AI IGNITE pour Coinrefri Air.",
+    categoryLabel: C.ai,
+    client: "Coinrefri",
+    country: "Pérou",
+  },
+  "talento-digital-ai-training": {
+    title: "L'IA dans les plans de formation SENCE – Talento Digital",
+    description:
+      "Volet IA des plans de formation SENCE de Talento Digital para Chile, réalisé avec Dyatec.",
+    categoryLabel: C.ai,
+    client: "Fundación Chile / Dyatec",
+    country: "Chili",
+  },
+  "el-salvador-eu-market-access": {
+    title: "Accès au marché de l'UE et mise en relation pour entreprises IT – Salvador",
+    description:
+      "Accompagnement à l'accès au marché de l'UE et mise en relation pour dix entreprises IT salvadoriennes, dans le cadre du projet Ilamatepec financé par l'UE et mis en œuvre par l'ITC.",
+    categoryLabel: C.business,
+    client: "Union européenne / Centre du commerce international (ITC)",
+    country: "Salvador",
+  },
+  "parkinson-schweiz-platform": {
+    title: "Parkinson Suisse – Plateforme trilingue d'une organisation de patients",
+    description:
+      "Développement et maintenance de l'ensemble de la plateforme web de Parkinson Suisse en allemand, français et italien : contenus de conseil, ligne Parkinfon, consultation en ligne, recherche de groupes d'entraide, petites annonces, événements, boutique, adhésions et dons.",
+    categoryLabel: C.webDevelopment,
+    client: "Parkinson Suisse",
+    country: "Suisse",
+  },
+  "brinel-design-system": {
+    title: "BRINEL | IQANTO – Site corporate sur un système de design UI",
+    description:
+      "Refonte sur un système de design UI (bibliothèque de composants, grille, typographie et couleur, éléments de contenu réutilisables), enrichi en continu depuis. Le système a porté le changement de marque complet de Net BRINEL à BRINEL | IQANTO sans seconde refonte. Bilingue roumain et anglais.",
+    categoryLabel: C.webDevelopment,
+    client: "BRINEL | IQANTO",
+    country: "Roumanie",
+  },
+  "remystahl-relaunch": {
+    title: "Remystahl – Refonte et catalogue produits",
+    description:
+      "Refonte complète sous TYPO3 sur un système de design UI réutilisable, autour d'un catalogue produits filtrable, avec téléchargements, certifications, actualités, carrières et demandes de devis en allemand, anglais, français et turc.",
+    categoryLabel: C.webDevelopment,
+    client: "Remystahl",
+    country: "Allemagne",
+  },
+  "stiftung-buehl-website": {
+    title: "Stiftung Bühl – Site web de la fondation",
+    description:
+      "Site web TYPO3 de la fondation, avec offres d'emploi, vérification des places disponibles en école et en formation, actualités et événements, dons, location d'une maison de vacances, newsletter et rapports annuels.",
+    categoryLabel: C.webDevelopment,
+    client: "Stiftung Bühl",
+    country: "Suisse",
+  },
+  "rcg-education-platforms": {
+    title: "Plateformes éducatives pour étudiants (TYPO3 + Moodle)",
+    description:
+      "Cinq plateformes TYPO3 + Moodle au service des stages, de la formation continue et de l'entrepreneuriat des étudiants du tourisme et de la restauration, avec contrats de stage en ligne, feuilles de temps et journaux, bibliothèque et cours virtuels, offres d'emploi, forum et outil de business plan Lean Canvas.",
+    categoryLabel: C.webDevelopment,
+    client: "RCG Consulting",
+    country: "Roumanie",
+  },
+  "arxia-accessibility-websites": {
+    title: "Sites web d'audit d'accessibilité – Conformité EN 301 549",
+    description:
+      "Deux sites TYPO3 pour les services d'audit d'accessibilité d'Arxia, construits et audités selon EN 301 549 V3.2.1 et WCAG 2.1 A + AA. Leurs rapports de conformité d'accessibilité complets (VPAT 2.5Rev) sont publiés, tous les critères applicables étant évalués Supports.",
+    categoryLabel: C.webDevelopment,
+    client: "Arxia (produit propre)",
+    country: "Roumanie",
   },
 };

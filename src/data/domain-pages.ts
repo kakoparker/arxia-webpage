@@ -555,7 +555,7 @@ export const domainPages: DomainPageContent[] = [
       { projectSlug: "icglr-websites" },
       { projectSlug: "somalia-websites" },
       { projectSlug: "risa-cms-govstack" },
-      { projectSlug: "rwanda-typo3-coaching" },
+      { projectSlug: "rwanda-integration-coaching" },
       { projectSlug: "rwanda-web-accessibility" },
     ],
     portfolioCategory: "web-development",
