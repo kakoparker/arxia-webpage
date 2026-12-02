@@ -32,10 +32,21 @@ export interface CaseStudyVideo {
   durationSeconds: number;
 }
 
-export type CaseStudyIcon = "translation" | "case-rails" | "migration" | "social-protection" | "multilingual";
+export type CaseStudyIcon =
+  | "translation"
+  | "case-rails"
+  | "migration"
+  | "social-protection"
+  | "multilingual"
+  | "standard"
+  | "audit"
+  | "climate"
+  | "agriculture"
+  | "trade"
+  | "health";
 
-/** The three line drawings of the impact section. */
-export type ImpactFigure = "burden" | "speed" | "institutions";
+/** The line drawings of the impact section (three per case study). */
+export type ImpactFigure = "burden" | "speed" | "institutions" | "traceability" | "verification";
 
 export interface CaseStudyContent {
   /** Short display title (the project's catalogue title is longer). */
@@ -189,6 +200,108 @@ const caseStudies: CaseStudy[] = [
       videoTitle: "Interoperable Refugee Services: the case in 80 seconds",
       videoDescription:
         "A short film on how Romania rebuilt refugee journeys across social protection, education and employment around one account and an AI translation layer.",
+    },
+  },
+  {
+    // Sources: the ICGLR use-case two-pager (Sep 2026), the IMPACT contracts
+    // DS-2024-01, DS-2024-02 and ARXIA-2025-02 (EU-funded, contracted by
+    // IMPACT), CRM entries DPI-001/003/011, and the Brazzaville adoption news.
+    // IMPACT's written authorisation to publish is on file (confirmed by
+    // Carlos, 2026-12-02). Add `video` once ONE CHAIN is on YouTube.
+    slug: "icglr-regional-data-sharing",
+    publishedAt: "2026-12-02",
+    content: {
+      title: "One Data Standard for the Great Lakes Region",
+      eyebrow: "Regional data interoperability",
+      practices: ["Data standards", "Interoperability"],
+      lede:
+        "How the twelve member states of the ICGLR came to share one auditable data architecture for minerals, from mine site to export: an EU-funded programme, contracted through IMPACT, in which Arxia led the technical work.",
+      summary:
+        "Twelve countries, one data language for minerals. A shared standard that lets a shipment be traced from the mine to the certificate, adopted by every ICGLR member state.",
+      metaDescription:
+        "How the 12 ICGLR member states adopted one auditable data standard for minerals, from mine to export, with Arxia as technical lead in an EU-funded programme.",
+      metrics: [
+        { value: "12", label: "Member states, one standard" },
+        { value: "1", label: "Data model, from mine to export" },
+        { value: "2", label: "Years as technical lead" },
+        { value: "EN · FR", label: "Bilingual standard and training" },
+      ],
+      problem: {
+        heading: "The problem",
+        paragraphs: [
+          "Twelve ICGLR member states each recorded minerals data their own way, with different definitions of a mine site, a licence and a shipment. The chain of custody could not be reconstructed across a border, and export certificates rested on figures no external party could verify.",
+          "Regional reporting meant reconciling spreadsheets that were never designed to fit together. Without a shared model, no amount of national effort produced traceability the region could stand behind.",
+        ],
+      },
+      solution: {
+        heading: "How we solved it",
+        intro:
+          "We started with the data standard, not the software. Every entity in the mining lifecycle was formally specified, with its attributes, types, validation rules and lifecycle behaviour, then built into a platform that follows the standard instead of hard-coding it.",
+        figCaption: "From standard to rollout",
+        figFrom: "Twelve definitions",
+        figTo: "One standard",
+        steps: [
+          { title: "Govern", text: "A data-sharing policy for the regional database, with the roles of the Secretariat and of each national authority." },
+          { title: "Model", text: "One semantic model for the full chain of custody: mine sites, licences, lots, actors and export." },
+          { title: "Publish", text: "Machine-readable schemas, an OpenAPI specification and a JSON-LD context, in English and French." },
+          { title: "Connect", text: "An interoperability layer linking national databases to a regional reporting platform over API." },
+          { title: "Adopt", text: "Validated with the member states, adopted in Brazzaville in April 2026, with a localisation manual for each country." },
+        ],
+        beneathLabel: "Built into every step",
+        layers: [
+          {
+            title: "Standard-driven design",
+            text: "The application reads its data model from the published schemas and changes with the standard, without manual recoding.",
+            icon: "standard",
+          },
+          {
+            title: "Auditable lifecycle records",
+            text: "Immutable, version-tagged records, append-only audit logs and a tamper-evident change history.",
+            icon: "audit",
+          },
+        ],
+      },
+      results: {
+        heading: "The result",
+        outcomes: [
+          { title: "A standard, adopted", text: "The region's shared reference for minerals data, adopted by all twelve member states." },
+          { title: "A build ready for rollout", text: "A reference national database with offline-first mobile collection, deployable country by country." },
+          { title: "Migration paths documented", text: "Burundi and Zambia assessed, with sequenced routes off their legacy systems." },
+        ],
+      },
+      impact: {
+        heading: "The impact: traceable minerals across a region",
+        items: [
+          { title: "Accelerated digital transformation", figure: "speed" },
+          { title: "Mineral traceability, mine to export", figure: "traceability" },
+          { title: "A stronger hand against illegal mining", figure: "verification" },
+        ],
+      },
+      apply: {
+        heading: "Where else the architecture applies",
+        body:
+          "Fragmented national data is not only a mining problem. Climate reporting, agricultural traceability, trade and public health hit the same wall, and the same neutral layer answers it. The standard changes. The architecture does not.",
+        figCaption: "The neutral layer",
+        pattern: {
+          users: "Regional body · Regulators · Financiers",
+          core: "Shared standard + conformance validation",
+          services: ["Country", "Country", "Private actor"],
+        },
+        uses: [
+          { title: "Climate & environment", text: "MRV data that survives verification.", icon: "climate" },
+          { title: "Agriculture & food systems", text: "Origin traceable across borders.", icon: "agriculture" },
+          { title: "Trade & customs", text: "One record, accepted at every border.", icon: "trade" },
+          { title: "Public health & statistics", text: "Comparable indicators, reported once.", icon: "health" },
+        ],
+      },
+      cta: {
+        heading: "Let’s talk.",
+        body:
+          "For any region building shared data infrastructure, Arxia has delivered it end to end: the standard, the platform and the country rollout.",
+      },
+      videoTitle: "One Chain: the ICGLR case in 90 seconds",
+      videoDescription:
+        "A short film on how twelve Great Lakes countries replaced twelve ways of recording minerals with one shared, verifiable data standard.",
     },
   },
 ];

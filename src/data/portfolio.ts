@@ -154,9 +154,10 @@ export const portfolioProjects: PortfolioProject[] = [
     domain: "data",
     description:
       "Developed the technical architecture and requirements specification for the regional data sharing platform to be used by 12 member states of ICGLR.",
-    client: "GIZ / ICGLR",
+    client: "European Union (via IMPACT) / GIZ / ICGLR",
     country: "Regional (ICGLR – 12 member states)",
     year: "2024–2026",
+    featured: true,
     category: "interoperability",
     categoryLabel: "Interoperability and Standardization",
   },
@@ -215,7 +216,7 @@ export const portfolioProjects: PortfolioProject[] = [
     domain: "data",
     description:
       "Development of data sharing policy, technical standard, semantic data model and technical transposition for ICGLR and 12 member countries.",
-    client: "Impact Transform / ICGLR",
+    client: "European Union / IMPACT / ICGLR",
     country: "Regional (ICGLR – 12 member countries)",
     year: "2025",
     category: "data-governance",
@@ -878,7 +879,7 @@ export const featuredProjects = portfolioProjects.filter((p) => p.featured);
 // ─────────────────────────────────────────────────────────────────────────────
 import { portfolioEs, type PortfolioOverlay } from "./i18n/portfolio.es";
 import { portfolioFr } from "./i18n/portfolio.fr";
-import { hasCaseStudy } from "./case-study-links";
+import { CASE_STUDY_SLUGS, hasCaseStudy } from "./case-study-links";
 
 const PORTFOLIO_OVERLAYS: Record<string, Record<string, PortfolioOverlay>> = {
   es: portfolioEs,
@@ -911,8 +912,13 @@ export function getProjects(locale: string = "en"): PortfolioProject[] {
  */
 export function getFeaturedProjects(locale: string = "en"): PortfolioProject[] {
   const featured = getProjects(locale).filter((p) => p.featured);
+  // Case studies lead in their own order (CASE_STUDY_SLUGS), so the homepage
+  // lead is chosen there, not by where a project sits in this list.
+  const caseOrder = (slug: string) => CASE_STUDY_SLUGS.indexOf(slug);
   return [
-    ...featured.filter((p) => hasCaseStudy(p.slug)),
+    ...featured
+      .filter((p) => hasCaseStudy(p.slug))
+      .sort((a, b) => caseOrder(a.slug) - caseOrder(b.slug)),
     ...featured.filter((p) => !hasCaseStudy(p.slug)),
   ];
 }
