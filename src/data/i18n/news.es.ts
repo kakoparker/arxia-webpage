@@ -18,6 +18,254 @@ export interface NewsArticleOverlay {
 }
 
 export const newsEs: Record<string, NewsArticleOverlay> = {
+  "arxia-appn-general-assembly-sierra-leone-public-procurement": {
+    title:
+      "Arxia lidera el panel sobre interoperabilidad en compras públicas en la 6.ª Asamblea General de la APPN en Sierra Leona",
+    seoTitle: "APPN 2026: interoperabilidad en compras públicas",
+    excerpt:
+      "Los responsables de las autoridades de compras públicas de toda África se reúnen en Sierra Leona. Daniel Homorodean, CEO de Arxia, es el ponente principal sobre cómo la interoperabilidad puede construir mercados regionales de compras integrados.",
+    metaDescription:
+      "Daniel Homorodean, CEO de Arxia, es ponente principal en la 6.ª Asamblea General de la APPN en Sierra Leona, sobre interoperabilidad y compras públicas.",
+    coverAlt:
+      "Tarjeta de ponente de Daniel Homorodean, de Arxia, ponente principal en la 6.ª Asamblea General de la Red Africana de Compras Públicas en Sierra Leona.",
+    body: [
+      {
+        text: "Un proveedor de un país africano debería poder competir por un contrato público en el país vecino. Eso depende menos de los acuerdos comerciales por sí solos que de que los sistemas y los datos de compras puedan funcionar juntos más allá de las fronteras.",
+      },
+      { text: "Los responsables de las autoridades de compras de África, en una misma sala" },
+      {
+        text: "El 8 de diciembre, la Red Africana de Compras Públicas (APPN | RACOP) celebra su 6.ª Asamblea General en Sierra Leona, con los responsables de las autoridades de compras públicas de todo el continente.",
+      },
+      {
+        text: "Daniel Homorodean, CEO de Arxia, es el ponente principal del panel \"Digital Transformation of Public Procurement: Building Integrated Regional Procurement Markets\".",
+      },
+      { text: "La interoperabilidad como base de los mercados regionales" },
+      {
+        text: "La ponencia se centra en la interoperabilidad de sistemas y datos en las compras públicas, y en la gobernanza estratégica de la interoperabilidad y la evolución digital. Juntas son la base de mercados regionales integrados y abiertos a proveedores transfronterizos, en el espíritu de la Zona de Libre Comercio Continental Africana.",
+      },
+      { text: "Conoce el trabajo de Arxia en compras públicas electrónicas →" },
+    ],
+  },
+  "arxia-typo3-camp-africa-2026-diani-kenya": {
+    title:
+      "TYPO3 Camp Africa: 14 países y seis gobiernos respaldan la estandarización de los sitios web gubernamentales",
+    seoTitle: "TYPO3 Camp Africa 2026 en Diani, Kenia",
+    excerpt:
+      "El primer TYPO3 Camp Africa reunió a 14 países en Diani, Kenia, entre ellos seis delegaciones gubernamentales oficiales. La propuesta de estandarizar los sitios web de gobierno recibió un fuerte respaldo.",
+    metaDescription:
+      "El primer TYPO3 Camp Africa reunió a 14 países y seis delegaciones de gobierno en Kenia, con fuerte apoyo a estandarizar los sitios web gubernamentales.",
+    coverAlt: "Participantes del TYPO3 Camp Africa 2026 en Diani, Kenia.",
+    body: [
+      {
+        text: "El sitio web de un gobierno es la ventana de comunicación del Estado con su ciudadanía y con el mundo. Ningún Estado puede permitirse uno inseguro, inaccesible o sin mantenimiento, y por eso cada gobierno debería gestionar sus sitios web como una pieza esencial de su infraestructura pública digital.",
+      },
+      { text: "Tres días en Diani" },
+      {
+        text: "Del 2 al 4 de diciembre se celebró en Diani, Kenia, el primer TYPO3 Camp Africa. Reunió a representantes de 14 países, entre ellos seis gobiernos africanos representados oficialmente, junto con referentes de la web y del código abierto de África y de otras regiones.",
+      },
+      {
+        text: "Hubo participantes de Kenia, Uganda, Ruanda, Yibuti, Costa de Marfil, Somalia, Etiopía, Túnez y Burundi, junto con miembros del TYPO3 Community Expansion Committee de Alemania, Noruega, España, Canadá y Rumania. Daniel Homorodean, CEO de Arxia, dirige el comité, y Arxia fue uno de los patrocinadores del encuentro.",
+      },
+      { alt: "Daniel Homorodean, de Arxia, en su presentación en el TYPO3 Camp Africa en Diani." },
+      { text: "Fuerte respaldo a los sitios web gubernamentales estandarizados" },
+      {
+        text: "La propuesta de estandarizar los sitios web de gobierno recibió un fuerte respaldo de las delegaciones gubernamentales. Se apoya en el éxito de Ruanda y en la especificación desarrollada en el marco del proyecto GovStack. Los presentes coincidieron en que este es el momento de impulsar proyectos similares en sus propios países.",
+      },
+      { alt: "Participantes en una mesa de trabajo del TYPO3 Camp Africa." },
+      { text: "La base de una comunidad TYPO3 africana" },
+      {
+        text: "En tres intensas jornadas, el encuentro sentó las bases de una comunidad TYPO3 africana y de una visión común: personas que comparten, contribuyen y se apoyan mutuamente, con un espíritu de apertura y soberanía digital. La comunidad está abierta a todos los que comparten ese espíritu.",
+      },
+      {
+        text: "Nuestro agradecimiento a los patrocinadores, TYPO3 Association, Arxia, Toumoro, in2code, TypoConsult e internezzo, y al equipo organizador, Alina Fleser, Mathias Bolt Lesniak y Philippe Fekete.",
+      },
+      { text: "Conoce el trabajo de Arxia en portales web de gobierno →" },
+    ],
+  },
+  "arxia-typo3-meetup-accra-ghana-gabs-2026": {
+    title:
+      "Código abierto para los sitios web de gobierno: un meetup de TYPO3 en Accra durante la German-African Business Summit",
+    seoTitle: "Meetup de TYPO3 en Accra, en la GABS 2026",
+    excerpt:
+      "En Accra, una delegación de TYPO3 encabezada por Daniel Homorodean, CEO de Arxia, encontró plena sintonía con la Agencia Nacional de Tecnologías de la Información de Ghana sobre sitios web de gobierno estandarizados y de código abierto.",
+    metaDescription:
+      "Un meetup de TYPO3 en Accra, en la GABS 2026, encontró plena sintonía con NITA Ghana sobre sitios web de gobierno estandarizados y de código abierto.",
+    coverAlt:
+      "Meetup de TYPO3 en Accra, Ghana, celebrado en el marco de la German-African Business Summit 2026.",
+    body: [
+      {
+        text: "Estandarizar los sitios web de gobierno sobre código abierto beneficia a las instituciones, pero la mayor oportunidad es para el talento informático local: proyectos predecibles y bien planificados, más competitivos gracias a un CMS de código abierto de última generación.",
+      },
+      { text: "Una semana intensa en Accra" },
+      {
+        text: "La delegación de TYPO3, encabezada por Daniel Homorodean, CEO de Arxia y responsable del TYPO3 Community Expansion Committee, pasó una semana en Accra reuniéndose con la comunidad informática, las instituciones centrales y los socios internacionales de desarrollo.",
+      },
+      {
+        text: "El 24 de noviembre, la Cámara de Industria y Comercio Alemana en Ghana (AHK Ghana) acogió un meetup de TYPO3 en el marco de la German-African Business Summit (GABS 2026). Reunió a representantes del gobierno, universidades, asociaciones profesionales de TI y empresas tecnológicas locales.",
+      },
+      { alt: "Daniel Homorodean en su presentación en el meetup de TYPO3 en Accra." },
+      { text: "Sintonía con la agencia nacional de TI de Ghana" },
+      {
+        text: "El mensaje a favor de la estandarización y del código abierto para los sitios web de gobierno llegó en el momento justo. Encontró plena sintonía con la visión de la National Information Technology Agency (NITA) de Ghana y su equipo.",
+      },
+      { alt: "Participantes haciendo preguntas en el meetup de TYPO3 en Accra." },
+      {
+        text: "Varios invitados participaron a distancia. El Dr. Emmanuel Niyikora, de la UIT, respaldó la adopción de los principios de GovStack en Ghana. Chenayi Mutambasere habló del poder innovador del joven talento informático africano, y Kafui Amanfu, director ejecutivo del Institute of ICT Professionals Ghana, expresó su confianza en que TYPO3 puede ampliar el empleo y las oportunidades de negocio del ecosistema digital local.",
+      },
+      { text: "Conoce el trabajo de Arxia en portales web de gobierno →" },
+    ],
+  },
+  "arxia-francotech-2026-typo3-meetup-cambodia": {
+    title:
+      "Arxia en Phnom Penh: FrancoTech 2026 y un meetup de TYPO3 a sala llena en Camboya",
+    seoTitle: "Arxia en FrancoTech 2026 y TYPO3 Camboya",
+    excerpt:
+      "Arxia expuso en FrancoTech 2026, durante la Cumbre de la Francofonía en Phnom Penh, y después ayudó a lanzar una comunidad TYPO3 en Camboya con dos ministerios en la sala.",
+    metaDescription:
+      "Arxia expuso en FrancoTech 2026 en Phnom Penh y luego celebró un meetup de TYPO3 a sala llena en Camboya, con la presencia de dos ministerios.",
+    coverAlt: "TYPO3 Meetup Cambodia en Phnom Penh, noviembre de 2026.",
+    body: [
+      {
+        text: "Camboya ocupa un lugar especial para Arxia. Arxia desarrolla actualmente proyectos de interoperabilidad para el sector público en el país, y en noviembre el equipo pasó una semana completa en Phnom Penh.",
+      },
+      { text: "FrancoTech 2026 en la Cumbre de la Francofonía" },
+      {
+        text: "Del 14 al 16 de noviembre, Arxia expuso en FrancoTech 2026, la feria de innovación de la XX Cumbre de la Francofonía, en el stand 15 del pabellón de Rumania.",
+      },
+      {
+        text: "El stand mostró cómo Arxia acompaña a los Estados en la construcción de su infraestructura pública digital en tres áreas: interoperabilidad e intercambio de datos, digitalización de los servicios públicos y estandarización de los sitios web gubernamentales. El objetivo era también ampliar la red de socios locales de Arxia en todo el espacio francófono.",
+      },
+      { alt: "Cartel de Arxia para FrancoTech 2026: stand 15, pabellón de Rumania, Phnom Penh, del 14 al 16 de noviembre." },
+      { text: "Un meetup de TYPO3 a sala llena" },
+      {
+        text: "El 19 de noviembre, el TYPO3 Meetup Cambodia despertó un gran interés en la industria informática, entre desarrolladores y en las instituciones públicas, con dos ministerios presentes. El Ministerio de Correos y Telecomunicaciones valoró muy positivamente la propuesta, ya que el país se prepara para estandarizar los sitios web del sector público, y un Bien Público Digital probado en gobiernos y alineado con GovStack puede ser el camino adecuado.",
+      },
+      { alt: "Participantes en el TYPO3 Meetup Cambodia en Phnom Penh." },
+      {
+        text: "Todos los presentes acordaron continuar los intercambios como comunidad TYPO3 Camboya. Nuestro agradecimiento a Web Essentials y a Visay Keo por facilitar el encuentro y por su trabajo sostenido en la adopción de TYPO3 en Camboya.",
+      },
+      { text: "Conoce el trabajo de Arxia en interoperabilidad →" },
+    ],
+  },
+  "arxia-govtech-forum-costa-rica-2026": {
+    title:
+      "GovTech Forum Costa Rica 2026: Arxia sobre IA agéntica, interoperabilidad y la gobernanza que hay detrás de ambas",
+    seoTitle: "Arxia en el GovTech Forum Costa Rica 2026",
+    excerpt:
+      "Dos ponentes de Arxia subieron al escenario del GovTech Forum Costa Rica. Carlos Parker dio una conferencia magistral sobre la arquitectura que el Estado necesita para la IA agéntica. Daniel Homorodean habló de la gobernanza que hace funcionar la interoperabilidad.",
+    metaDescription:
+      "En el GovTech Forum Costa Rica 2026, Carlos Parker y Daniel Homorodean, de Arxia, hablaron de IA agéntica, DPI y gobernanza de la interoperabilidad.",
+    coverAlt:
+      "Daniel Homorodean, de Arxia, en su ponencia en el GovTech Forum Costa Rica 2026 en San José.",
+    body: [
+      {
+        text: "El 3 de noviembre, el GovTech Forum Costa Rica reunió en San José a líderes del sector público, expertos internacionales y empresas tecnológicas para hablar de la evolución digital de los gobiernos. Arxia subió dos veces al escenario.",
+      },
+      { text: "La IA agéntica en el Estado empieza por el harness, no por el modelo" },
+      {
+        text: "Carlos Parker, director de Negocios Internacionales de Arxia, dio una conferencia magistral sobre la arquitectura que las instituciones públicas necesitan para adoptar IA agéntica de forma segura y eficaz. Sus mensajes principales:",
+      },
+      {
+        items: [
+          {
+            lead: "Soberanía en IA no es lo mismo que modelos soberanos.",
+            text: "La mayor parte de un harness agéntico no tiene que ver con el modelo. Son los datos, las reglas, el conocimiento, los sistemas, las personas y la gobernanza. Si los gobiernos son dueños del harness, el modelo se convierte en un commodity.",
+          },
+          {
+            lead: "La DPI es la base del harness agéntico del Estado.",
+            text: "Para los gobiernos es más importante construir la infraestructura pública digital a la que los agentes puedan acceder que desarrollar ellos mismos cada agente.",
+          },
+          {
+            lead: "La adopción empieza de adentro hacia afuera.",
+            text: "Hay que dejar atrás el sesgo del chatbot y empezar por acelerar el trabajo interno con los funcionarios, en entornos seguros y gobernados. Las personas transforman las organizaciones, no la tecnología.",
+          },
+        ],
+      },
+      { alt: "Carlos Parker, de Arxia, durante su conferencia magistral en el GovTech Forum Costa Rica 2026." },
+      { text: "La quinta dimensión de la interoperabilidad" },
+      {
+        text: "Daniel Homorodean, CEO de Arxia, abordó un patrón conocido: se implementa una buena plataforma de intercambio de datos y la ciudadanía sigue llevando papeles de una oficina a otra. La interoperabilidad suele plantearse en cuatro dimensiones: legal, modelos de datos, procesos y tecnología. El éxito depende de una quinta dimensión transversal, la gobernanza estratégica guiada por un propósito humano.",
+      },
+      {
+        text: "La transformación digital resulta eficaz y sostenible cuando la arquitectura parte de las personas, elimina las barreras burocráticas y pone la dignidad humana en el centro, con la tecnología como habilitadora.",
+      },
+      { text: "Una semana de reuniones en San José" },
+      {
+        text: "El foro abrió una semana de reuniones con instituciones públicas, universidades y socios privados en San José. Varios de esos intercambios ya se están convirtiendo en oportunidades concretas de cooperación intercontinental, en torno a la propuesta central de Arxia: la gobernanza estratégica de la interoperabilidad en registros digitales, intercambio de datos, plataformas de servicios electrónicos y sitios web institucionales estandarizados.",
+      },
+      { alt: "Ponentes y organizadores en el escenario del GovTech Forum Costa Rica 2026." },
+      {
+        text: "Nuestro agradecimiento a Luis Adrián Salazar y Marcelo Burman por la organización del foro, y a los demás ponentes, Siim Sikkut, Branka Panic, Hebert Paguas y Kateryna Frolova, que mostró cómo Ucrania ha usado la transformación digital como herramienta de resiliencia.",
+      },
+      { text: "Conoce el trabajo de Arxia sobre el Estado agéntico →" },
+    ],
+  },
+  "arxia-senegal-end-to-end-digitalization-administrative-procedures": {
+    title:
+      "998 procedimientos mapeados: Arxia acompaña a Senegal en la digitalización de extremo a extremo de los servicios públicos",
+    seoTitle: "Senegal: 998 procedimientos mapeados",
+    excerpt:
+      "Senegal ha optado por una digitalización completa, de extremo a extremo, de los servicios públicos. Arxia facilitó el trabajo que mapeó 998 procedimientos administrativos y produjo una guía metodológica nacional.",
+    metaDescription:
+      "Arxia facilitó el mapeo de 998 procedimientos administrativos en Senegal y una guía nacional para digitalizar los servicios públicos de extremo a extremo.",
+    coverAlt:
+      "Daniel Homorodean, de Arxia, facilita un taller con ministerios e instituciones públicas de Senegal sobre la gobernanza de la digitalización.",
+    body: [
+      {
+        text: "Muchos gobiernos invierten en portales de servicios donde la ciudadanía encuentra solo unos pocos servicios en funcionamiento, reconstruyen plataformas completas cada tres años o digitalizan solo la interfaz mientras los funcionarios siguen moviendo papel entre oficinas. La tecnología ya existe. El éxito depende mucho más de un enfoque de gobierno integral, una gobernanza clara, metodologías obligatorias y una rendición de cuentas exigible.",
+      },
+      { text: "Senegal elige el camino exigente" },
+      {
+        text: "Senegal cuenta con una visión estratégica sólida a través del New Deal Technologique, el apoyo del proyecto Goin' Digital de la GIZ y un firme anclaje en los principios de GovStack y en la soberanía digital. Ha elegido el camino exigente pero sostenible de una digitalización completa, de extremo a extremo, hacia un Estado sin papel e interconectado, basado en el principio de una sola vez, la interoperabilidad desde el diseño, la tecnología reemplazable y la evolución continua de los procedimientos administrativos.",
+      },
+      { text: "De 998 procedimientos a un método nacional" },
+      {
+        text: "Durante cuatro meses, Daniel Homorodean, CEO de Arxia, facilitó talleres, debates y la elaboración de guías con las que ministerios e instituciones públicas examinaron los procesos existentes, aclararon responsabilidades y construyeron juntos el camino a seguir. El trabajo empezó con el mapeo de 998 procedimientos administrativos, que ofrece una imagen compartida y detallada de cómo se prestan los servicios y quién es responsable de cada paso.",
+      },
+      { alt: "Un funcionario senegalés presenta el principio de una sola vez durante un taller." },
+      { text: "A partir de esa imagen, una guía metodológica nacional cubre ahora:" },
+      {
+        items: [
+          { text: "la priorización de los servicios a digitalizar" },
+          { text: "la documentación de la realidad actual, el modelo AS-IS" },
+          { text: "la simplificación y optimización de los procedimientos" },
+          {
+            text: "la documentación funcional y los requisitos tecnológicos comunes para la implementación, preservando la libertad de reemplazar soluciones técnicas, proveedores o fabricantes",
+          },
+        ],
+      },
+      {
+        text: "Se está desarrollando un marco de gobernanza para establecer responsabilidades, hacer auditables los niveles de servicio y equilibrar la coherencia nacional con la autonomía institucional. El trabajo exige a las instituciones cuestionar prácticas establecidas y decidir juntas, y sienta las bases de una transformación duradera.",
+      },
+      { alt: "Representantes de ministerios e instituciones de Senegal en una sesión de trabajo." },
+      { text: "Conoce el trabajo de Arxia en servicios electrónicos →" },
+    ],
+  },
+  "arxia-impact-ia-2026-abidjan-ai-implementation": {
+    title: "De la ambición a la implementación de la IA: Arxia en IMPACT IA 2026 en Abiyán",
+    seoTitle: "IMPACT IA 2026 en Abiyán: de la ambición a la acción",
+    excerpt:
+      "IMPACT IA 2026 en Abiyán marcó el paso de declarar ambiciones en IA a organizar su implementación. Daniel Homorodean, CEO de Arxia, participó como experto en los talleres de habilitadores.",
+    metaDescription:
+      "Daniel Homorodean, CEO de Arxia, estuvo en los talleres de IMPACT IA 2026 en Abiyán sobre casos de uso, priorización y sandboxes regulatorios para la IA.",
+    coverAlt: "Sala de conferencias de IMPACT IA 2026 en Abiyán, Costa de Marfil.",
+    coverCredit: "Foto: Salience Consulting",
+    body: [
+      {
+        text: "El evento IMPACT IA 2026 de Costa de Marfil, en Abiyán, marcó un cambio en la forma de abordar la adopción de la IA en África: de declarar ambiciones a organizar la implementación.",
+      },
+      { text: "Organizar la implementación" },
+      {
+        text: "El evento, con el apoyo del Ministerio de Transición Digital e Innovación Tecnológica y del Grupo Banco Mundial, combinó un amplio mapeo de casos de uso de IA en distintos sectores, una priorización colectiva con las partes interesadas y una atención temprana a las condiciones que hacen posible el despliegue. Daniel Homorodean, CEO de Arxia, participó como experto en los talleres de habilitadores, junto a Salience Consulting y TechPool Africa.",
+      },
+      { alt: "Presentación de los casos de uso prioritarios de IA en IMPACT IA 2026 en Abiyán." },
+      { text: "Los sandboxes regulatorios, en el centro" },
+      {
+        text: "El continente está preparado, con una mentalidad innovadora, ecosistemas comprometidos, voluntad política y alianzas internacionales de financiamiento y tecnología. Para equilibrar la innovación disruptiva con la mitigación de riesgos, los sandboxes regulatorios serán clave. Ofrecen un marco controlado y tecnológicamente neutral para prototipar y validar, abierto a especialistas talentosos y a empresas locales ambiciosas.",
+      },
+      { text: "Conoce el trabajo de Arxia sobre el Estado agéntico →" },
+    ],
+  },
   "arxia-uganda-digital-public-services-kampala": {
     title:
       "Registros, intercambio de datos y un portal de servicios: Arxia acompaña la siguiente fase de los servicios públicos digitales de Uganda",
